@@ -1,0 +1,39 @@
+# Target
+CONFIG_IDF_TARGET="esp32s3"
+
+# PSRAM (Octal SPI on Korvo 2)
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_SPEED_80M=y
+CONFIG_SPIRAM_BOOT_INIT=y
+
+# mbedTLS DTLS + SRTP (required for WebRTC)
+CONFIG_MBEDTLS_SSL_PROTO_DTLS=y
+CONFIG_MBEDTLS_SSL_DTLS_SRTP=y
+
+# mbedTLS debug (enable temporarily for DTLS troubleshooting)
+CONFIG_MBEDTLS_DEBUG=y
+
+# Task stack sizes
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+
+# WiFi
+CONFIG_ESP_WIFI_ENABLE_WPA3_SAE=y
+
+# LWIP
+CONFIG_LWIP_MAX_SOCKETS=16
+
+# HTTP client
+CONFIG_ESP_HTTP_CLIENT_ENABLE_HTTPS=n
+
+# I2C driver (required by BSP, matches official examples)
+CONFIG_CODEC_I2C_BACKWARD_COMPATIBLE=n
+
+# Enable experimental features (required by some components)
+CONFIG_IDF_EXPERIMENTAL_FEATURES=y
+
+# Flash size (Korvo 2 has 16MB)
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+
+# Partition table
+CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y

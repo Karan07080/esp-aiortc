@@ -1,0 +1,6 @@
+dependencies:
+  idf: ">=5.4"
+  espressif/esp_peer: "^1.2"
+  espressif/esp_codec_dev: "~1.5"
+  espressif/esp_libsrtp: "^1.0.0"
+  espressif/esp32_s3_korvo_2: "^4.1.2"

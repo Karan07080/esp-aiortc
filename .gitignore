@@ -1,0 +1,29 @@
+# ESP-IDF build artifacts
+build/
+managed_components/
+dependencies.lock
+sdkconfig.old
+
+# Python
+python/venv/
+python/__pycache__/
+*.pyc
+*.pyo
+
+# Recordings
+python/recording.wav
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Cache
+.cache/
+
+# Claude
+.claude/

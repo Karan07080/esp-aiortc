@@ -1,0 +1,27 @@
+menu "ESP-aiortc Configuration"
+
+    config WIFI_SSID
+        string "WiFi SSID"
+        default "myssid"
+        help
+            SSID of the WiFi network to connect to.
+
+    config WIFI_PASSWORD
+        string "WiFi Password"
+        default "mypassword"
+        help
+            Password for the WiFi network.
+
+    config SIGNALING_SERVER_IP
+        string "Python Signaling Server IP"
+        default "192.168.1.100"
+        help
+            IP address of the Python signaling/WebRTC server.
+
+    config SIGNALING_SERVER_PORT
+        int "Signaling Server Port"
+        default 8080
+        help
+            HTTP port of the Python signaling server.
+
+endmenu
